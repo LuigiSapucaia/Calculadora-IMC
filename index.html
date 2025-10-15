@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora IMC</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="calculate_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png">
+
+</head>
+
+<body>
+  <div class="containerGeral">
+    <Div class="containerCalculo">
+
+      <div class="detalheCalculadora">
+        <h1>Calculadora - IMC</h1>
+        <span class="detalheCalculo"></span>
+      </div>
+
+      <div class="input-container peso">
+        <p>Peso em kg</p>
+        <div class="flex">
+          <span class="icone">
+            <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24px" viewBox="0 0 24 24" width="24px" fill="#fff">
+              <g>
+                <rect fill="none" height="24" width="24" />
+              </g>
+              <g>
+                <path d="M14,11V8c4.56-0.58,8-3.1,8-6H2c0,2.9,3.44,5.42,8,6l0,3c-3.68,0.73-8,3.61-8,11h6v-2H4.13c0.93-6.83,6.65-7.2,7.87-7.2 s6.94,0.37,7.87,7.2H16v2h6C22,14.61,17.68,11.73,14,11z M18.87,4C17.5,5.19,15,6.12,12,6.12C9,6.12,6.5,5.19,5.13,4H18.87z M12,22 c-1.1,0-2-0.9-2-2c0-0.55,0.22-1.05,0.59-1.41C11.39,17.79,16,16,16,16s-1.79,4.61-2.59,5.41C13.05,21.78,12.55,22,12,22z" />
+              </g>
+            </svg>
+          </span>
+          <input type="text" id="kg" autocomplete="off">
+          <span class=" kg">KG</span>
+        </div>
+      </div>
+
+      <div class="input-container peso">
+        <p>Altura em metros</p>
+        <div class="flex">
+          <span class="icone">
+            <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24px" viewBox="0 0 24 24" width="24px" fill="#fff">
+              <g>
+                <rect fill="none" height="24" width="24" />
+              </g>
+              <g>
+                <g>
+                  <path d="M17.66,17.66l-1.06,1.06l-0.71-0.71l1.06-1.06l-1.94-1.94l-1.06,1.06l-0.71-0.71l1.06-1.06l-1.94-1.94l-1.06,1.06 l-0.71-0.71l1.06-1.06L9.7,9.7l-1.06,1.06l-0.71-0.71l1.06-1.06L7.05,7.05L5.99,8.11L5.28,7.4l1.06-1.06L4,4v14c0,1.1,0.9,2,2,2 h14L17.66,17.66z M7,17v-5.76L12.76,17H7z" />
+                </g>
+              </g>
+            </svg>
+          </span>
+          <input type="text" id="m" autocomplete="off">
+          <span class="kg">m</span>
+        </div>
+      </div>
+
+      <div class="botao">
+        <button onclick="eledele()" style="font-size: 20px;">Calcular</button>
+      </div>
+
+      <span class="detalheLinha"></span>
+
+      <div class="calculo">
+
+        <span>
+          <p id="calculo">0</p>
+          <h3>Seu IMC</h3>
+        </span>
+
+        <p id="pesoIdeal">Você está no peso ideal!</p>
+      </div>
+
+      <span class="detalheLinha"></span>
+
+    </Div>
+
+    <div class="containerTexto">
+      <p>Tabela usada para classificar o resultado do cálculo do IMC (Índice de Massa Corporal).</p>
+
+      <p>Segue os critérios da Organização Mundial da Saúde (OMS). Ela relaciona o valor do IMC <br>com a faixa de classificação de peso:</p>
+
+
+      <div class="containerLista">
+
+        <table>
+          <tr>
+            <td class="classificaçãoDetalhe">IMC (kg/m²)</th>
+            <td class="classificaçãoDetalhe">Classificação</th>
+          </tr>
+          <tr>
+            <td>Menor que 18,5</td>
+            <td>Abaixo do peso</td>
+          </tr>
+          <tr>
+            <td>18,5 – 24,9</td>
+            <td>Peso normal</td>
+          </tr>
+          <tr>
+            <td>25 – 29,9</td>
+            <td>Sobrepeso</td>
+          </tr>
+
+          <tr>
+            <td>30 – 34,9</td>
+            <td>Obesidade grau I</td>
+          </tr>
+
+          <tr>
+            <td>35 – 39,9</td>
+            <td>Obesidade grau II</td>
+          </tr>
+
+          <tr>
+            <td>40 ou mais</td>
+            <td>Obesidade grau III</td>
+          </tr>
+        </table>
+
+
+
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

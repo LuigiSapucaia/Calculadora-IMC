@@ -1,0 +1,26 @@
+.containerGeral {
+  display: flex;
+  gap: 10px;
+}
+
+.verdin {
+  color: #2ff571;
+}
+
+table {
+  border-collapse: collapse;
+  width: 700px;
+}
+
+td {
+  margin: 0;
+  border-top: 1px solid #333;
+  padding: 13px;
+  text-align: initial;
+  font-size: 15px;
+}
+
+th {
+  margin-left: 30px;
+  text-align: inherit;
+}

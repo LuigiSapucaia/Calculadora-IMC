@@ -1,0 +1,129 @@
+body {
+  background-color: #1e2231;
+  font-family: Poppins;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  color: #fff;
+}
+
+.containerCalculo {
+  background-color: #4e505b;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+.peso input {
+  width: 100%;
+  font-size: 20px;
+  border: 0;
+  background-color: transparent;
+  outline: none;
+  color: #fff;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-radius: 4px;
+  background-color: #a3acc9;
+  height: 44px;
+}
+
+.kg {
+  margin: 20px;
+}
+
+.containerCalculo button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2ff571;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.containerCalculo button:hover {
+  background-color: #19ca54;
+}
+
+.calculo span {
+  color: #2ff571;
+}
+
+.calculo p {
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+.calculo h3 {
+  color: #fff;
+  font-size: 15px;
+  font-weight: normal;
+  white-space: nowrap;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.calculo {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.detalheCalculadora h1 {
+  display: block;
+  font-family: Poppins;
+  font-weight: Regular;
+  font-size: 30px;
+  white-space: nowrap;
+}
+
+.botao {
+  margin-top: 20px;
+}
+
+.icone {
+  display: grid;
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+.detalheCalculo {
+  display: block;
+  position: relative;
+  border-top: 2px solid #19ca54;
+  width: 120px;
+  bottom: 20px;
+}
+
+.detalheLinha {
+  display: block;
+  border-top: 1px solid #fff;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.input-container p {
+  margin: 0;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+.classificaçãoDetalhe {
+  border-bottom: 1px solid #19ca54;
+  border-top: 1px solid #1e2231;
+}
